@@ -125,8 +125,3 @@ streamlit run app/app.py
 
 ---
 
-## 🎓 Academic Defense & Viva Highlights
-- **Model Selection Rationale:** MobileNetV2 uses depthwise separable convolutions to dramatically cut FLOPs while preserving ImageNet feature representations, making it ideal for vehicular microcontrollers.
-- **Data Leakage Prevention:** Maintained an isolated, stratified held-out test set of 1,368 images that was never touched during training or tuning.
-- **Safety Priority:** Focused primarily on **Fatigue Recall** (95.61%), because missing a drowsy driver is far more dangerous than sounding an occasional false alarm.
-- **Temporal Stabilization:** Filtered transient blinks using rolling exponential smoothing, reducing false alarms by 80.0%.
